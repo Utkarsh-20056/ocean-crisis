@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Our Oceans - Sustainable Future</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Particles -->
+    <canvas id="bubble-canvas"></canvas>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="ocean-background">
+            <div class="wave wave1"></div>
+            <div class="wave wave2"></div>
+            <div class="wave wave3"></div>
+        </div>
+        <div class="container hero-content fade-in-up">
+            <h1 class="hero-title">Protect Our Oceans, <br> <span class="text-glow">Protect Our Future</span></h1>
+            <p class="hero-subtitle">Conserve and sustainably use the oceans, seas and marine resources for sustainable development. Join us in preserving the blue heart of our planet.</p>
+            <a href="join.html" class="btn btn-primary glass-btn">Join the Movement <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems py-section" id="problems">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">The Ocean Crisis</h2>
+                <div class="title-divider"></div>
+            </div>
+            
+            <div class="card-grid">
+                <div class="glass-card problem-card fade-in">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-bottle-water"></i>
+                    </div>
+                    <h3>Plastic Pollution</h3>
+                    <p>8 million tons of plastic enter our oceans every year, devastating marine ecosystems and entering the food chain.</p>
+                </div>
+
+                <div class="glass-card problem-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-fish"></i>
+                    </div>
+                    <h3>Overfishing</h3>
+                    <p>Unsustainable fishing practices deplete fish stocks, threatening food security and marine biodiversity.</p>
+                </div>
+
+                <div class="glass-card problem-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="icon-wrapper">
+                        <i class="fa-brands fa-pagelines"></i>
+                    </div>
+                    <h3>Coral Destruction</h3>
+                    <p>Pollution and destructive fishing methods are destroying coral reefs, the rainforests of the sea.</p>
+                </div>
+
+                <div class="glass-card problem-card fade-in" style="transition-delay: 0.3s;">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-temperature-arrow-up"></i>
+                    </div>
+                    <h3>Climate Change</h3>
+                    <p>Ocean warming and acidification threaten marine life and natural habitats on a global scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact py-section" id="impact">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Why It Matters</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card glass-card fade-in">
+                    <div class="stat-icon"><i class="fa-solid fa-wind"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="50">0</span>%</div>
+                    <p class="stat-text">Of the world's oxygen is produced by the oceans.</p>
+                </div>
+
+                <div class="stat-card glass-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="3">0</span>B+</div>
+                    <p class="stat-text">People depend on marine resources for livelihoods.</p>
+                </div>
+
+                <div class="stat-card glass-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="stat-icon"><i class="fa-solid fa-dumpster"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="8">0</span>M</div>
+                    <p class="stat-text">Tons of plastic enter our oceans every year.</p>
+                </div>
+
+                <div class="stat-card glass-card fade-in" style="transition-delay: 0.3s;">
+                    <div class="stat-icon"><i class="fa-solid fa-water"></i></div>
+                    <div class="stat-number"><span class="counter" data-target="25">0</span>%</div>
+                    <p class="stat-text">Of all marine life is supported by coral reefs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions py-section" id="solutions">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">Our Solutions for a Sustainable Ocean</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="solutions-layout">
+                <div class="solution-item glass-card fade-in">
+                    <div class="solution-icon"><i class="fa-solid fa-ship"></i></div>
+                    <div class="solution-content">
+                        <h3>Sustainable Fishing Practices</h3>
+                        <p>Implementing quotas and eco-friendly methods to ensure fish populations can replenish naturally.</p>
+                    </div>
+                </div>
+
+                <div class="solution-item glass-card fade-in" style="transition-delay: 0.1s;">
+                    <div class="solution-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div class="solution-content">
+                        <h3>Marine Protected Areas</h3>
+                        <p>Creating safe zones where marine ecosystems can recover and thrive without human interference.</p>
+                    </div>
+                </div>
+
+                <div class="solution-item glass-card fade-in" style="transition-delay: 0.2s;">
+                    <div class="solution-icon"><i class="fa-solid fa-recycle"></i></div>
+                    <div class="solution-content">
+                        <h3>Reducing Plastic Waste</h3>
+                        <p>Promoting circular economies, reducing single-use plastics, and cleaning our shorelines.</p>
+                    </div>
+                </div>
+
+                <div class="solution-item glass-card fade-in" style="transition-delay: 0.3s;">
+                    <div class="solution-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+                    <div class="solution-content">
+                        <h3>Conservation Education</h3>
+                        <p>Raising global awareness about the importance of oceans and inspiring community action.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section py-section">
+        <div class="cta-background"></div>
+        <div class="container cta-content text-center fade-in">
+            <h2>Together We Can Save Our Oceans</h2>
+            <p>Your actions today determine the future of our blue planet. Join thousands of others in making a difference.</p>
+            <div class="cta-buttons">
+                <a href="#solutions" class="btn btn-outline glass-btn">Learn More</a>
+                <a href="join.html" class="btn btn-primary glass-btn">Get Involved</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2026 Ocean Conservation. Protect Our Oceans, Protect Our Future.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
